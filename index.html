@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hungarian Grammar Notes – Units 2–26</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap');
+
+  :root {
+    --bg: #0f0f13;
+    --surface: #1a1a22;
+    --surface2: #22222e;
+    --border: #2e2e3e;
+    --accent: #7c6ef5;
+    --accent2: #f5a623;
+    --accent3: #4ecdc4;
+    --accent4: #ff6b6b;
+    --text: #e8e8f0;
+    --muted: #888899;
+    --green: #5dbb8f;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 24px 16px;
+  }
+
+  .page-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 32px;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+  }
+
+  .page-header h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, var(--accent), var(--accent3));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+  }
+
+  .page-header p {
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 32px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 32px;
+  }
+
+  .toc-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    grid-column: 1 / -1;
+  }
+
+  .toc a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 12px;
+    padding: 3px 0;
+    transition: color 0.2s;
+  }
+
+  .toc a:hover { color: var(--accent3); }
+
+  .unit {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+
+  .unit-header {
+    background: var(--surface2);
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .unit-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--accent);
+    background: rgba(124,110,245,0.12);
+    border: 1px solid rgba(124,110,245,0.25);
+    padding: 3px 9px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+
+  .unit-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--text);
+  }
+
+  .unit-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .section {
+    border-left: 3px solid var(--accent);
+    padding-left: 16px;
+  }
+
+  .section.green { border-color: var(--green); }
+  .section.orange { border-color: var(--accent2); }
+  .section.teal { border-color: var(--accent3); }
+  .section.red { border-color: var(--accent4); }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+
+  .section.green .section-title { color: var(--green); }
+  .section.orange .section-title { color: var(--accent2); }
+  .section.teal .section-title { color: var(--accent3); }
+  .section.red .section-title { color: var(--accent4); }
+
+  ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  ul li {
+    padding-left: 18px;
+    position: relative;
+    color: var(--text);
+    font-size: 13px;
+  }
+
+  ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--muted);
+    font-size: 10px;
+    top: 2px;
+  }
+
+  ul li strong {
+    color: var(--accent3);
+    font-weight: 500;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    font-family: 'DM Mono', monospace;
+    margin-top: 4px;
+  }
+
+  th {
+    background: rgba(124,110,245,0.15);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 500;
+    padding: 7px 10px;
+    text-align: left;
+    border: 1px solid var(--border);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  td {
+    padding: 7px 10px;
+    border: 1px solid var(--border);
+    color: var(--text);
+    vertical-align: top;
+  }
+
+  tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+
+  .hu { color: var(--accent3); font-weight: 500; }
+  .en { color: var(--muted); font-style: italic; }
+  .rule { color: var(--accent2); font-weight: 500; }
+  .warn { color: var(--accent4); font-weight: 500; }
+  .good { color: var(--green); font-weight: 500; }
+
+  .pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-family: 'DM Mono', monospace;
+    font-weight: 500;
+    margin: 0 2px;
+  }
+
+  .pill-accent { background: rgba(124,110,245,0.2); color: var(--accent); border: 1px solid rgba(124,110,245,0.3); }
+  .pill-teal { background: rgba(78,205,196,0.2); color: var(--accent3); border: 1px solid rgba(78,205,196,0.3); }
+  .pill-orange { background: rgba(245,166,35,0.2); color: var(--accent2); border: 1px solid rgba(245,166,35,0.3); }
+  .pill-red { background: rgba(255,107,107,0.2); color: var(--accent4); border: 1px solid rgba(255,107,107,0.3); }
+  .pill-green { background: rgba(93,187,143,0.2); color: var(--green); border: 1px solid rgba(93,187,143,0.3); }
+
+  .example-block {
+    background: rgba(78,205,196,0.05);
+    border: 1px solid rgba(78,205,196,0.15);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-top: 8px;
+    font-size: 13px;
+  }
+
+  .ex-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+  }
+
+  .ex-row:last-child { margin-bottom: 0; }
+
+  .callout {
+    background: rgba(245,166,35,0.08);
+    border: 1px solid rgba(245,166,35,0.2);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 12px;
+    color: var(--accent2);
+    margin-top: 8px;
+  }
+
+  .callout::before { content: '⚠ '; }
+
+  .grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .mini-table { font-size: 12px; }
+
+  @media (max-width: 600px) {
+    .toc { grid-template-columns: 1fr; }
+    .grid2 { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 1.4rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>Lépésenként Magyarul 1</h1>
+  <p>Grammar Exam Notes · Units 2–26 · Durst Péter (2017)</p>
+</div>
+
+<nav class="toc">
+  <div class="toc-title">📚 Quick Navigation</div>
+  <a href="#u2">Unit 2 – Pronouns & Articles</a>
+  <a href="#u5">Unit 5 – -ban/-ben & van</a>
+  <a href="#u6">Unit 6 – Vowel Harmony & Verbs</a>
+  <a href="#u8">Unit 8 – Postpositions & -i</a>
+  <a href="#u9">Unit 9 – Plural Nouns</a>
+  <a href="#u10">Unit 10 – Adjectives & ez/az</a>
+  <a href="#u11">Unit 11 – Full Verb Conjugation</a>
+  <a href="#u13">Unit 13 – -val/-vel (with)</a>
+  <a href="#u14">Unit 14 – -n/-on/-en/-ön</a>
+  <a href="#u15">Unit 15 – Accusative Case</a>
+  <a href="#u16">Unit 16 – Accusative: Adjectives</a>
+  <a href="#u17">Unit 17 – ír/hív/nyit & -nál/-nél</a>
+  <a href="#u18">Unit 18 – jön/megy & Hova?</a>
+  <a href="#u19">Unit 19 – Honnan? Suffixes</a>
+  <a href="#u20">Unit 20 – -ik Verbs</a>
+  <a href="#u21">Unit 21 – Time Expressions</a>
+  <a href="#u22">Unit 22 – Double-Consonant Verbs</a>
+  <a href="#u23">Unit 23 – Infinitive</a>
+  <a href="#u24">Unit 24 – szeret/akar/tud</a>
+  <a href="#u25">Unit 25 – Wishes, Requests & Dative</a>
+  <a href="#u26">Unit 26 – Possessive</a>
+</nav>
+
+<!-- ======== UNIT 2 ======== -->
+<div class="unit" id="u2">
+  <div class="unit-header">
+    <span class="unit-num">Unit 2</span>
+    <span class="unit-title">Personal Pronouns & Definite Article</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Personal Pronouns (Singular)</div>
+      <table>
+        <tr><th>Pronoun</th><th>Meaning</th><th>Verb form</th><th>Note</th></tr>
+        <tr><td class="hu">én</td><td>I</td><td class="hu">vagyok</td><td>1st person</td></tr>
+        <tr><td class="hu">te</td><td>you (informal)</td><td class="hu">vagy</td><td>2nd person sg verb</td></tr>
+        <tr><td class="hu">ön</td><td>you (formal)</td><td>—</td><td>uses 3rd person verb</td></tr>
+        <tr><td class="hu">ő</td><td>he/she</td><td class="warn">no verb "van"!</td><td>No gender distinction</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li>Pronouns are often <strong>omitted</strong> in neutral sentences — the verb ending tells you the person</li>
+        <li><strong>ő lengyel</strong> (not <em>ő lengyel van</em>) — 3rd person drops van when describing identity/nationality</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Én lengyel vagyok.</span><span class="en">I am Polish.</span></div>
+        <div class="ex-row"><span class="hu">Te japán vagy.</span><span class="en">You are Japanese.</span></div>
+        <div class="ex-row"><span class="hu">Ő lengyel.</span><span class="en">He/she is Polish.</span></div>
+      </div>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">Definite Article: a / az</div>
+      <ul>
+        <li>Word starts with a <strong>vowel</strong> → <span class="pill pill-teal">az</span></li>
+        <li>Word starts with a <strong>consonant</strong> → <span class="pill pill-teal">a</span></li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">az alma</span><span class="en">the apple</span><span class="hu">a könyv</span><span class="en">the book</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 3 NOTE ======== -->
+<div class="unit" id="u3">
+  <div class="unit-header">
+    <span class="unit-num">Unit 3</span>
+    <span class="unit-title">kér + -t ending (intro to accusative)</span>
+  </div>
+  <div class="unit-body">
+    <div class="section orange">
+      <div class="section-title">Quick Note</div>
+      <ul>
+        <li>The verb <span class="hu">kér</span> (ask for, order) requires the <strong>accusative -t ending</strong> on the noun</li>
+        <li>Full accusative rules → Unit 15 (N19)</li>
+        <li><strong>Examples:</strong> rágót, csokit — the -t may have a linking vowel before it</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ======== UNIT 5 ======== -->
+<div class="unit" id="u5">
+  <div class="unit-header">
+    <span class="unit-num">Unit 5</span>
+    <span class="unit-title">-ban/-ben suffix & van (location)</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">The -ban / -ben suffix (= "in")</div>
+      <table>
+        <tr><th>Word type</th><th>Suffix</th><th>Example</th></tr>
+        <tr><td>Back vowel (a, á, o, ó, u, ú) or mixed</td><td class="pill pill-accent">-ban</td><td class="hu">Magyarországban → Magyarországban</td></tr>
+        <tr><td>Front vowel only (e, é, i, í, ö, ő, ü, ű)</td><td class="pill pill-teal">-ben</td><td class="hu">Bécsben</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li><strong>Mixed words</strong> (both back + front vowels) → always take <strong>-ban</strong></li>
+        <li><strong>Compound words</strong> → the <em>last component</em> determines the suffix</li>
+        <li>Word ends in <strong>-a</strong> → becomes <strong>-á</strong>: tea → teában</li>
+        <li>Word ends in <strong>-e</strong> → becomes <strong>-é</strong>: körte → körtében</li>
+      </ul>
+    </div>
+
+    <div class="section green">
+      <div class="section-title">van (to be) — Location Rule</div>
+      <ul>
+        <li><strong>Van is NOT used</strong> for nationality/identity: <span class="hu">Kati magyar.</span></li>
+        <li><strong>Van IS used</strong> for location: <span class="hu">Kati itt van.</span></li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 6 ======== -->
+<div class="unit" id="u6">
+  <div class="unit-header">
+    <span class="unit-num">Unit 6</span>
+    <span class="unit-title">Vowel Harmony + Verb Conjugation (singular) + -ul/-ül</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">⚡ Vowel Harmony – THE MASTER RULE</div>
+      <table>
+        <tr><th>Verb/word type</th><th>Vowels it contains</th><th>Ending</th></tr>
+        <tr><td>Back vowel</td><td class="hu">a, á, o, ó, u, ú (or mixed)</td><td class="pill pill-orange">-ok / -ban / -nak…</td></tr>
+        <tr><td>Front vowel</td><td class="hu">e, é, i, í</td><td class="pill pill-teal">-ek / -ben / -nek…</td></tr>
+        <tr><td>Rounded front vowel</td><td class="hu">ö, ő, ü, ű</td><td class="pill pill-accent">-ök / -ben / -nek…</td></tr>
+      </table>
+      <div class="callout">This rule applies to ALL suffixes throughout Hungarian grammar!</div>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">Singular Verb Conjugation (Present)</div>
+      <table>
+        <tr><th>Person</th><th>Back vowel</th><th>Front vowel</th><th>Rounded</th></tr>
+        <tr><td>én (I)</td><td class="hu">-ok</td><td class="hu">-ek</td><td class="hu">-ök</td></tr>
+        <tr><td>te (you)</td><td class="hu">-sz</td><td class="hu">-sz</td><td class="hu">-sz</td></tr>
+        <tr><td>ő/ön (he/she/formal you)</td><td class="hu">— (root)</td><td class="hu">— (root)</td><td class="hu">— (root)</td></tr>
+      </table>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">vár → várok, vársz, vár</span><span class="en">wait</span></div>
+        <div class="ex-row"><span class="hu">él → élek, élsz, él</span><span class="en">live</span></div>
+        <div class="ex-row"><span class="hu">ül → ülök, ülsz, ül</span><span class="en">sit</span></div>
+      </div>
+    </div>
+
+    <div class="section orange">
+      <div class="section-title">-ul / -ül suffix (languages)</div>
+      <ul>
+        <li>Added to nationality adjectives to form language adverbs</li>
+        <li>Back/mixed words → <span class="pill pill-orange">-ul</span> &nbsp; Front words → <span class="pill pill-teal">-ül</span></li>
+        <li>Word ending in <strong>-a</strong> → lengthens to <strong>-á</strong>: francesa → franciául</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">magyar → magyarul</span><span class="en">in Hungarian</span></div>
+        <div class="ex-row"><span class="hu">angol → angolul</span><span class="en">in English</span></div>
+        <div class="ex-row"><span class="hu">német → németül</span><span class="en">in German</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 8 ======== -->
+<div class="unit" id="u8">
+  <div class="unit-header">
+    <span class="unit-num">Unit 8</span>
+    <span class="unit-title">Postpositions & the -i ending</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Postpositions (come AFTER the noun)</div>
+      <table>
+        <tr><th>Hungarian</th><th>English</th></tr>
+        <tr><td class="hu">alatt</td><td>under</td></tr>
+        <tr><td class="hu">fölött</td><td>above</td></tr>
+        <tr><td class="hu">mellett</td><td>next to</td></tr>
+        <tr><td class="hu">mögött</td><td>behind</td></tr>
+        <tr><td class="hu">előtt</td><td>in front of</td></tr>
+        <tr><td class="hu">között</td><td>between</td></tr>
+      </table>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">az asztal alatt</span><span class="en">under the table</span></div>
+        <div class="ex-row"><span class="hu">a ház mögött</span><span class="en">behind the house</span></div>
+      </div>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">The -i ending (adjective from place)</div>
+      <ul>
+        <li>Added to town/country names to form adjectives indicating origin</li>
+        <li><span class="hu">Budapest → budapesti</span>, <span class="hu">London → londoni</span></li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 9 ======== -->
+<div class="unit" id="u9">
+  <div class="unit-header">
+    <span class="unit-num">Unit 9</span>
+    <span class="unit-title">Plural of Nouns + Plural Pronouns & van</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Plural Suffix -k (with linking vowels)</div>
+      <table>
+        <tr><th>Word type</th><th>Plural ending</th><th>Examples</th></tr>
+        <tr><td>Ends in vowel</td><td class="pill pill-accent">-k</td><td class="hu">autó → autók, táska → táskák</td></tr>
+        <tr><td>Back vowel (most)</td><td class="pill pill-orange">-ok</td><td class="hu">asztal → asztalok, virág → virágok</td></tr>
+        <tr><td>Front vowel</td><td class="pill pill-teal">-ek</td><td class="hu">szék → székek, kert → kertek</td></tr>
+        <tr><td>Rounded front vowel</td><td class="pill pill-accent">-ök</td><td class="hu">tör → török</td></tr>
+        <tr><td>Back vowel (special -á- words)</td><td class="pill pill-red">-ak</td><td class="hu">ház → házak, ágy → ágyak</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li>Words ending in <strong>-tár</strong> → always take <strong>-ak</strong>: szótár → szótárak</li>
+        <li>Word ending in <strong>-a</strong> → <strong>-á</strong> before suffix: táska → táskák</li>
+        <li>Word ending in <strong>-e</strong> → <strong>-é</strong> before suffix: körte → körték</li>
+        <li>Compound words: <em>last component</em> determines ending</li>
+      </ul>
+    </div>
+
+    <div class="section green">
+      <div class="section-title">Plural Personal Pronouns + van</div>
+      <table>
+        <tr><th>Pronoun</th><th>Meaning</th><th>Van form</th></tr>
+        <tr><td class="hu">mi</td><td>we</td><td class="hu">vagyunk</td></tr>
+        <tr><td class="hu">ti</td><td>you (plural informal)</td><td class="hu">vagytok</td></tr>
+        <tr><td class="hu">önök</td><td>you (plural formal)</td><td class="hu">vannak</td></tr>
+        <tr><td class="hu">ők</td><td>they</td><td class="hu">vannak</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li>Location rule still applies for plural: <span class="hu">A pincérek itt vannak.</span></li>
+        <li>Identity: no van → <span class="hu">A pincérek magyarok.</span></li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 10 ======== -->
+<div class="unit" id="u10">
+  <div class="unit-header">
+    <span class="unit-num">Unit 10</span>
+    <span class="unit-title">Plural of Adjectives & Demonstrative Pronouns</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Plural Adjectives</div>
+      <ul>
+        <li>Adjectives <strong>before</strong> a noun → NOT pluralized (attributive)</li>
+        <li>Adjectives <strong>after</strong> a noun (predicate) → pluralized</li>
+        <li>Most back vowel adjectives take <span class="pill pill-red">-ak</span> (not -ok!)</li>
+        <li>Adjectives ending in <strong>-i, -ú, -ű</strong> need a linking vowel: régiek, szomorúak, könnyűek</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Az autók nagyok.</span><span class="en">The cars are big. (predicate → pluralized)</span></div>
+        <div class="ex-row"><span class="hu">A nagy autók itt vannak.</span><span class="en">The big cars are here. (attributive → no plural)</span></div>
+      </div>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">Demonstrative Pronouns: ez / az</div>
+      <table>
+        <tr><th></th><th>Singular</th><th>Plural</th></tr>
+        <tr><td>this / these</td><td class="hu">ez</td><td class="hu">ezek</td></tr>
+        <tr><td>that / those</td><td class="hu">az</td><td class="hu">azok</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li>Always used with definite article + noun: <span class="hu">az az asztal</span> (that table) — az appears twice!</li>
+        <li>First <em>az</em> = demonstrative pronoun, second <em>az</em> = article</li>
+        <li>Plural: both noun AND demonstrative are pluralized: <span class="hu">azok az asztalok</span></li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 11/12 ======== -->
+<div class="unit" id="u11">
+  <div class="unit-header">
+    <span class="unit-num">Units 11–12</span>
+    <span class="unit-title">Full Verb Conjugation (Regular) + iszik & eszik</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Present Tense – All Persons (Indefinite Conjugation)</div>
+      <table>
+        <tr><th>Person</th><th>Back (vár)</th><th>Front (él)</th><th>Rounded (ül)</th></tr>
+        <tr><td>én</td><td class="hu">várok</td><td class="hu">élek</td><td class="hu">ülök</td></tr>
+        <tr><td>te</td><td class="hu">vársz</td><td class="hu">élsz</td><td class="hu">ülsz</td></tr>
+        <tr><td>ő/ön</td><td class="hu">vár</td><td class="hu">él</td><td class="hu">ül</td></tr>
+        <tr><td>mi</td><td class="hu">várunk</td><td class="hu">élünk</td><td class="hu">ülünk</td></tr>
+        <tr><td>ti</td><td class="hu">vártok</td><td class="hu">éltek</td><td class="hu">ültök</td></tr>
+        <tr><td>ők/önök</td><td class="hu">várnak</td><td class="hu">élnek</td><td class="hu">ülnek</td></tr>
+      </table>
+      <div class="callout">Present tense can mean both simple AND continuous: "I wait" AND "I am waiting"</div>
+    </div>
+
+    <div class="section orange">
+      <div class="section-title">Irregular: iszik (drink) & eszik (eat)</div>
+      <table>
+        <tr><th>Person</th><th>iszik (drink)</th><th>eszik (eat)</th></tr>
+        <tr><td>én</td><td class="hu">iszom</td><td class="hu">eszem</td></tr>
+        <tr><td>te</td><td class="hu">iszol</td><td class="hu">eszel</td></tr>
+        <tr><td>ő</td><td class="hu">iszik</td><td class="hu">eszik</td></tr>
+        <tr><td>mi</td><td class="hu">iszunk</td><td class="hu">eszünk</td></tr>
+        <tr><td>ti</td><td class="hu">isztok</td><td class="hu">esztek</td></tr>
+        <tr><td>ők</td><td class="hu">isznak</td><td class="hu">esznek</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li>What you eat/drink → needs <strong>accusative -t ending</strong></li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Iszom egy kávét.</span><span class="en">I'm drinking a coffee.</span></div>
+        <div class="ex-row"><span class="hu">Eszem egy szendvicset.</span><span class="en">I'm eating a sandwich.</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 13 ======== -->
+<div class="unit" id="u13">
+  <div class="unit-header">
+    <span class="unit-num">Unit 13</span>
+    <span class="unit-title">-val/-vel suffix ("with")</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">-val / -vel Rules</div>
+      <ul>
+        <li>Words with only front vowels → <span class="pill pill-teal">-vel</span></li>
+        <li>Back vowel or mixed words → <span class="pill pill-orange">-val</span></li>
+        <li>-a → -á and -e → -é rule applies</li>
+      </ul>
+    </div>
+
+    <div class="section red">
+      <div class="section-title">⚠ Assimilation Rule (consonant-final words)</div>
+      <ul>
+        <li>The <strong>-v-</strong> of the suffix assimilates to the word-final consonant</li>
+        <li><span class="hu">tanár</span> (teacher) + val → <span class="hu">tanárral</span></li>
+        <li><span class="hu">sajt</span> (cheese) + val → <span class="hu">sajttal</span></li>
+        <li><span class="hu">barát</span> (friend) + val → <span class="hu">baráttal</span></li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Katival megyek.</span><span class="en">I'm going with Kati.</span></div>
+        <div class="ex-row"><span class="hu">kávéval</span><span class="en">with coffee</span><span class="hu">tejjel</span><span class="en">with milk</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 14 ======== -->
+<div class="unit" id="u14">
+  <div class="unit-header">
+    <span class="unit-num">Unit 14</span>
+    <span class="unit-title">-n/-on/-en/-ön suffix & Place Names</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Choosing the right variation</div>
+      <table>
+        <tr><th>Word ending</th><th>Suffix</th><th>Example</th></tr>
+        <tr><td>Ends in vowel</td><td class="pill pill-accent">-n</td><td class="hu">hétfő → hétfőn</td></tr>
+        <tr><td>Front vowel + consonant</td><td class="pill pill-teal">-en</td><td class="hu">szék → széken</td></tr>
+        <tr><td>Back/mixed + consonant</td><td class="pill pill-orange">-on</td><td class="hu">asztal → asztalon</td></tr>
+        <tr><td>Rounded front + consonant</td><td class="pill pill-accent">-ön</td><td class="hu">bőrönd → bőröndön</td></tr>
+      </table>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">Main uses of -n/-on/-en/-ön</div>
+      <ul>
+        <li><strong>On top of:</strong> asztalon (on the table)</li>
+        <li><strong>Public transport:</strong> buszon, villamoson, vonaton</li>
+        <li><strong>Days of week:</strong> hétfőn, kedden, szerdán, csütörtökön, pénteken, szombaton, vasárnap</li>
+        <li><strong>Seasons:</strong> nyáron (summer), télen (winter)</li>
+        <li><strong>Events/places:</strong> órán (in class), piacon (market), repülőtéren (airport), koncerten (concert)</li>
+      </ul>
+    </div>
+
+    <div class="section orange">
+      <div class="section-title">Place Names: -ban/-ben OR -n/-on/-en/-ön?</div>
+      <ul>
+        <li>Most Hungarian places → <strong>-n/-on/-en/-ön</strong>: Magyarországon, Budapesten, Szegeden</li>
+        <li>Some countries + some Hungarian towns → <strong>-ban/-ben</strong>: Amerikában, Spanyolországban, Debrecenben, Egerben</li>
+        <li><em>Must memorize which takes which!</em></li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 15 ======== -->
+<div class="unit" id="u15">
+  <div class="unit-header">
+    <span class="unit-num">Unit 15</span>
+    <span class="unit-title">Accusative Case (-t/-ot/-at/-et/-öt) + -s/-sz/-z Verbs</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">When to use accusative?</div>
+      <ul>
+        <li>Required after these verbs: <span class="hu">vásárol, vesz, főz, lát, kér, olvas, vár, mos, eszik, iszik</span></li>
+        <li>The noun following the verb gets a <strong>-t ending</strong></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Accusative Suffixes – Decision Chart</div>
+      <table>
+        <tr><th>Word type</th><th>Suffix</th><th>Examples</th></tr>
+        <tr><td>Ends in vowel</td><td class="pill pill-accent">-t</td><td class="hu">alma → almát, autó → autót</td></tr>
+        <tr><td>Ends in -s, -sz, -z, -l, -r, -n</td><td class="pill pill-accent">-t</td><td class="hu">leves → levest, asztal → asztalt, sör → sört</td></tr>
+        <tr><td>Back vowel (most)</td><td class="pill pill-orange">-ot</td><td class="hu">ablak → ablakot, vonat → vonatot</td></tr>
+        <tr><td>Front vowel</td><td class="pill pill-teal">-et</td><td class="hu">szék → széket, tej → tejet</td></tr>
+        <tr><td>Rounded front vowel</td><td class="pill pill-accent">-öt</td><td class="hu">tök → tököt, bőrönd → bőröndöt</td></tr>
+        <tr><td>Back vowel (1-syllable, -á-)</td><td class="pill pill-red">-at</td><td class="hu">ház → házat, ágy → ágyat, haj → hajat</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li>Word ending in <strong>-a</strong> → -á before suffix: szoba → szobát</li>
+        <li>Word ending in <strong>-e</strong> → -é before suffix: körte → körtét</li>
+        <li>Words in <strong>-tár</strong> → always -at: szótár → szótárat</li>
+        <li>Irregular vowel-shortening: kéz → kezet, kenyér → kenyeret, pohár → poharat</li>
+      </ul>
+    </div>
+
+    <div class="section red">
+      <div class="section-title">Verbs ending in -s, -sz, -z → special 2nd person (te)</div>
+      <ul>
+        <li>Regular 2nd person = <strong>-sz</strong>, but -s/-sz/-z verbs use <strong>-ol/-el/-öl</strong> instead</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">mos → mosol</span><span class="en">you wash</span></div>
+        <div class="ex-row"><span class="hu">vesz → veszel</span><span class="en">you buy</span></div>
+        <div class="ex-row"><span class="hu">főz → főzöl</span><span class="en">you cook</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 16 ======== -->
+<div class="unit" id="u16">
+  <div class="unit-header">
+    <span class="unit-num">Unit 16</span>
+    <span class="unit-title">Accusative of Adjectives & Numerals</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Adjectives used as nouns (objects)</div>
+      <ul>
+        <li>Adjectives can function as objects → get accusative ending</li>
+        <li>Key difference from nouns: adjectives ending in <strong>-s/-sz/-z</strong> take accusative <strong>WITH linking vowel</strong> (unlike nouns)</li>
+        <li>Most back vowel adjectives take <strong>-at</strong> (not -ot): magas → magasat, okos → okosat</li>
+        <li>Exception: nagy → nagyot</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Egy pirosat kérek.</span><span class="en">A red one, please.</span></div>
+        <div class="ex-row"><span class="hu">Négyet kérek.</span><span class="en">I'd like four, please. (numeral as object)</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 17 ======== -->
+<div class="unit" id="u17">
+  <div class="unit-header">
+    <span class="unit-num">Unit 17</span>
+    <span class="unit-title">ír/hív/nyit conjugation + -nál/-nél + Past tense of van</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">ír, hív, nyit — Back vowel endings despite front vowels!</div>
+      <ul>
+        <li>These verbs contain front vowels but take <strong>back vowel endings</strong> — historical exception</li>
+        <li>ír → írok, írsz, ír, írunk, írtok, írnak</li>
+        <li>hív → hívok, hívsz, hív, hívunk, hívtok, hívnak</li>
+        <li>nyit → nyitok, nyitsz, nyit…</li>
+        <li>Verbal prefix versions: <span class="hu">kinyit</span> (open), <span class="hu">felhív</span> (call), <span class="hu">megír</span> (write/finish writing)</li>
+      </ul>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">-nál/-nél suffix (at/near)</div>
+      <table>
+        <tr><th>Word type</th><th>Suffix</th></tr>
+        <tr><td>Front vowel only</td><td class="pill pill-teal">-nél</td></tr>
+        <tr><td>Back or mixed</td><td class="pill pill-orange">-nál</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li><strong>Near/by:</strong> Az iskola a múzeumnál van. (near the museum)</li>
+        <li><strong>At someone's place:</strong> Katinál vagyunk. (at Kati's)</li>
+        <li><strong>At a professional:</strong> Kati az orvosnál van. (at the doctor's)</li>
+        <li>Pronoun forms: nálam, nálad, nála, nálunk, nálatok, náluk</li>
+      </ul>
+    </div>
+
+    <div class="section green">
+      <div class="section-title">Past tense of van (to be)</div>
+      <table>
+        <tr><th>Person</th><th>Form</th></tr>
+        <tr><td>én</td><td class="hu">voltam</td></tr>
+        <tr><td>te</td><td class="hu">voltál</td></tr>
+        <tr><td>ő</td><td class="hu">volt</td></tr>
+        <tr><td>mi</td><td class="hu">voltunk</td></tr>
+        <tr><td>ti</td><td class="hu">voltatok</td></tr>
+        <tr><td>ők</td><td class="hu">voltak</td></tr>
+      </table>
+      <ul style="margin-top:10px"><li>Hungarian has only <strong>one past tense</strong> — anything before now = past tense</li></ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 18 ======== -->
+<div class="unit" id="u18">
+  <div class="unit-header">
+    <span class="unit-num">Unit 18</span>
+    <span class="unit-title">jön & megy conjugation + Hova? suffixes</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Irregular: jön (come) & megy (go)</div>
+      <table>
+        <tr><th>Person</th><th>jön (come)</th><th>megy (go)</th></tr>
+        <tr><td>én</td><td class="hu">jövök</td><td class="hu">megyek</td></tr>
+        <tr><td>te</td><td class="hu">jössz</td><td class="hu">mész</td></tr>
+        <tr><td>ő</td><td class="hu">jön</td><td class="hu">megy</td></tr>
+        <tr><td>mi</td><td class="hu">jövünk</td><td class="hu">megyünk</td></tr>
+        <tr><td>ti</td><td class="hu">jöttök</td><td class="hu">mentek</td></tr>
+        <tr><td>ők</td><td class="hu">jönnek</td><td class="hu">mennek</td></tr>
+      </table>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">The 3-Way Suffix System: Hol? / Hova? / Honnan?</div>
+      <table>
+        <tr><th>Question</th><th>Meaning</th><th>-ban/-ben</th><th>-n/-on/-en/-ön</th><th>-nál/-nél</th></tr>
+        <tr><td class="hu">Hol?</td><td>Where? (static)</td><td class="hu">-ban/-ben</td><td class="hu">-n/-on/-en/-ön</td><td class="hu">-nál/-nél</td></tr>
+        <tr><td class="hu">Hova?</td><td>Where to? (motion toward)</td><td class="hu">-ba/-be</td><td class="hu">-ra/-re</td><td class="hu">-hoz/-hez/-höz</td></tr>
+        <tr><td class="hu">Honnan?</td><td>From where? (motion away)</td><td class="hu">-ból/-ből</td><td class="hu">-ról/-ről</td><td class="hu">-tól/-től</td></tr>
+      </table>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Londonban vagyok.</span><span class="en">I'm in London. (Hol?)</span></div>
+        <div class="ex-row"><span class="hu">Londonba megyek.</span><span class="en">I'm going to London. (Hova?)</span></div>
+        <div class="ex-row"><span class="hu">Londonból jövök.</span><span class="en">I'm coming from London. (Honnan?)</span></div>
+      </div>
+    </div>
+
+    <div class="section orange">
+      <div class="section-title">Motion verbs used with Hova? suffixes</div>
+      <ul>
+        <li><span class="hu">érkezik</span> (arrive), <span class="hu">felszáll</span> (get on), <span class="hu">leül</span> (sit down)</li>
+        <li><span class="hu">tesz</span> (put), <span class="hu">indul</span> (depart), <span class="hu">jár</span> (go regularly)</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Kati felszáll a buszra.</span><span class="en">Kati gets on the bus.</span></div>
+        <div class="ex-row"><span class="hu">Leülök a székre.</span><span class="en">I sit down on the chair.</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 19 ======== -->
+<div class="unit" id="u19">
+  <div class="unit-header">
+    <span class="unit-num">Unit 19</span>
+    <span class="unit-title">Honnan? Suffixes + Place Adverbs</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Complete 3-Way System</div>
+      <table>
+        <tr><th>Relation</th><th>Hova? (to)</th><th>Hol? (at)</th><th>Honnan? (from)</th></tr>
+        <tr><td>inside</td><td class="hu">-ba/-be</td><td class="hu">-ban/-ben</td><td class="hu">-ból/-ből</td></tr>
+        <tr><td>on surface</td><td class="hu">-ra/-re</td><td class="hu">-n/-on/-en/-ön</td><td class="hu">-ról/-ről</td></tr>
+        <tr><td>at/near</td><td class="hu">-hoz/-hez/-höz</td><td class="hu">-nál/-nél</td><td class="hu">-tól/-től</td></tr>
+      </table>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">Special Place Adverbs</div>
+      <table>
+        <tr><th>Hova?</th><th>Hol?</th><th>Honnan?</th></tr>
+        <tr><td class="hu">ide (to here)</td><td class="hu">itt (here)</td><td class="hu">innen (from here)</td></tr>
+        <tr><td class="hu">oda (to there)</td><td class="hu">ott (there)</td><td class="hu">onnan (from there)</td></tr>
+        <tr><td class="hu">haza (home)</td><td class="hu">itthon / otthon</td><td class="hu">hazulról</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li><span class="hu">itthon</span> = at home (speaker IS home)</li>
+        <li><span class="hu">otthon</span> = at home (speaker is NOT home)</li>
+      </ul>
+    </div>
+
+    <div class="section green">
+      <div class="section-title">Pronoun forms for all 3</div>
+      <table>
+        <tr><th>Person</th><th>Hova? (-hoz)</th><th>Hol? (-nál)</th><th>Honnan? (-tól)</th></tr>
+        <tr><td>én</td><td class="hu">hozzám</td><td class="hu">nálam</td><td class="hu">tőlem</td></tr>
+        <tr><td>te</td><td class="hu">hozzád</td><td class="hu">nálad</td><td class="hu">tőled</td></tr>
+        <tr><td>ő</td><td class="hu">hozzá</td><td class="hu">nála</td><td class="hu">tőle</td></tr>
+        <tr><td>mi</td><td class="hu">hozzánk</td><td class="hu">nálunk</td><td class="hu">tőlünk</td></tr>
+        <tr><td>ti</td><td class="hu">hozzátok</td><td class="hu">nálatok</td><td class="hu">tőletek</td></tr>
+        <tr><td>ők</td><td class="hu">hozzájuk</td><td class="hu">náluk</td><td class="hu">tőlük</td></tr>
+      </table>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 20 ======== -->
+<div class="unit" id="u20">
+  <div class="unit-header">
+    <span class="unit-num">Unit 20</span>
+    <span class="unit-title">-ik Verbs & Verbal Prefixes</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">-ik Verbs — Conjugation Pattern</div>
+      <table>
+        <tr><th>Person</th><th>Back (lakik)</th><th>Front (főzelékez)</th><th>Rounded (öltözik)</th></tr>
+        <tr><td>én</td><td class="hu">lakom</td><td class="hu">—</td><td class="hu">öltözöm</td></tr>
+        <tr><td>te</td><td class="hu">laksz</td><td class="hu">—</td><td class="hu">öltözöl</td></tr>
+        <tr><td>ő</td><td class="hu">lakik</td><td class="hu">—</td><td class="hu">öltözik</td></tr>
+        <tr><td>mi</td><td class="hu">lakunk</td><td class="hu">—</td><td class="hu">öltözünk</td></tr>
+        <tr><td>ti</td><td class="hu">laktok</td><td class="hu">—</td><td class="hu">öltöztök</td></tr>
+        <tr><td>ők</td><td class="hu">laknak</td><td class="hu">—</td><td class="hu">öltöznek</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li><strong>-ik appears only in 3rd person singular</strong></li>
+        <li>1st person: <strong>-om/-em/-öm</strong> (not -ok/-ek/-ök)</li>
+        <li>2nd person: stem ends in -s/-sz/-z → use <strong>-ol/-el/-öl</strong></li>
+        <li>Plural forms: conjugate the stem <em>without</em> -ik, regular endings</li>
+      </ul>
+    </div>
+
+    <div class="section green">
+      <div class="section-title">Common -ik Verbs (must know!)</div>
+      <div class="grid2">
+        <ul>
+          <li><span class="hu">lakik</span> – live, reside</li>
+          <li><span class="hu">dolgozik</span> – work</li>
+          <li><span class="hu">reggelizik</span> – have breakfast</li>
+          <li><span class="hu">öltözik</span> – get dressed</li>
+          <li><span class="hu">eszik</span> – eat</li>
+          <li><span class="hu">focizik</span> – play football</li>
+          <li><span class="hu">utazik</span> – travel</li>
+          <li><span class="hu">tévézik</span> – watch TV</li>
+          <li><span class="hu">alszik</span> – sleep</li>
+          <li><span class="hu">úszik</span> – swim</li>
+        </ul>
+        <ul>
+          <li><span class="hu">napozik</span> – sunbathe</li>
+          <li><span class="hu">kezdődik</span> – begin</li>
+          <li><span class="hu">érkezik</span> – arrive</li>
+          <li><span class="hu">vacsorázik</span> – have dinner</li>
+          <li><span class="hu">találkozik</span> – meet</li>
+          <li><span class="hu">biciklizik</span> – ride a bike</li>
+          <li><span class="hu">játszik</span> – play</li>
+          <li><span class="hu">késik</span> – be late</li>
+          <li><span class="hu">sörözik</span> – have beer</li>
+          <li><span class="hu">internetezik</span> – use internet</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section orange">
+      <div class="section-title">Verbal Prefixes — Key Points</div>
+      <ul>
+        <li>Common prefixes: <span class="hu">ki-</span> (out), <span class="hu">be-</span> (in/into), <span class="hu">fel-</span> (up), <span class="hu">le-</span> (down), <span class="hu">meg-</span> (completeness)</li>
+        <li>Can express <strong>direction</strong>: bemegy (go in), kimegy (go out)</li>
+        <li>Can <strong>change meaning</strong>: száll (fly) → felszáll (get on bus)</li>
+        <li>Can make static verbs into movement: ül (sit) → leül (sit down)</li>
+        <li><span class="hu">felöltözik</span> = same as öltözik but emphasizes completion</li>
+        <li><span class="hu">felvesz</span> = put on (clothing) — takes object (transitive)</li>
+        <li><span class="warn">öltözik/felöltözik cannot take an object!</span> Use felvesz: Kati felvesz egy pólót.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 21 ======== -->
+<div class="unit" id="u21">
+  <div class="unit-header">
+    <span class="unit-num">Unit 21</span>
+    <span class="unit-title">Time Expressions + velem/veled pronouns</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Telling the Time</div>
+      <ul>
+        <li><span class="hu">negyed</span> = quarter past → points to <em>next</em> hour: 10:15 = <span class="hu">negyed tizenegy</span></li>
+        <li><span class="hu">fél</span> = half → 11:30 = <span class="hu">fél tizenkettő</span></li>
+        <li><span class="hu">háromnegyed</span> = three-quarters → 10:45 = <span class="hu">háromnegyed tizenegy</span></li>
+        <li>"At what time?" = <span class="hu">Hány órakor? / Mikor?</span></li>
+        <li>Suffix for "at [time]" = <strong>-kor</strong> (only one form!): kettőkor (at two), félkor (at half past)</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Kettőkor jövök.</span><span class="en">I'm coming at two.</span></div>
+        <div class="ex-row"><span class="hu">Éjjel fél kettőkor</span><span class="en">at 1:30 at night</span></div>
+      </div>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">Time of Day Expressions</div>
+      <table class="mini-table">
+        <tr><td class="hu">hajnal</td><td>dawn</td><td class="hu">délután</td><td>afternoon</td></tr>
+        <tr><td class="hu">reggel</td><td>early morning</td><td class="hu">este</td><td>evening</td></tr>
+        <tr><td class="hu">délelőtt</td><td>morning</td><td class="hu">éjjel/éjszaka</td><td>night</td></tr>
+        <tr><td class="hu">dél</td><td>noon</td><td></td><td></td></tr>
+      </table>
+    </div>
+
+    <div class="section green">
+      <div class="section-title">velem/veled – "with me/you" pronouns</div>
+      <table class="mini-table">
+        <tr><td class="hu">velem</td><td>with me</td><td class="hu">velünk</td><td>with us</td></tr>
+        <tr><td class="hu">veled</td><td>with you</td><td class="hu">veletek</td><td>with you (pl)</td></tr>
+        <tr><td class="hu">vele</td><td>with him/her</td><td class="hu">velük</td><td>with them</td></tr>
+      </table>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Veled megyek.</span><span class="en">I'm going with you.</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 22 ======== -->
+<div class="unit" id="u22">
+  <div class="unit-header">
+    <span class="unit-num">Unit 22</span>
+    <span class="unit-title">Double-Consonant Verbs + -tól/-től/-ig + senki/semmi</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Verbs ending in 2 consonants or -ít</div>
+      <ul>
+        <li>Need <strong>linking vowel</strong> in: 2nd person singular (te), plural (ti), and 3rd person plural (ők)</li>
+        <li>Common verbs: <span class="hu">segít, tanít, fordít, ért, fest, mond, takarít, épít, ordít</span></li>
+      </ul>
+      <table>
+        <tr><th>Person</th><th>segít (help)</th><th>ért (understand)</th></tr>
+        <tr><td>én</td><td class="hu">segítek</td><td class="hu">értek</td></tr>
+        <tr><td>te</td><td class="hu">segítesz</td><td class="hu">értesz</td></tr>
+        <tr><td>ő</td><td class="hu">segít</td><td class="hu">ért</td></tr>
+        <tr><td>mi</td><td class="hu">segítünk</td><td class="hu">értünk</td></tr>
+        <tr><td>ti</td><td class="hu">segítetek</td><td class="hu">értek</td></tr>
+        <tr><td>ők</td><td class="hu">segítenek</td><td class="hu">értenek</td></tr>
+      </table>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">Time: -tól/-től (from) and -ig (until)</div>
+      <ul>
+        <li><span class="pill pill-orange">-tól/-től</span> = from (follows vowel harmony)</li>
+        <li><span class="pill pill-teal">-ig</span> = until / as far as (only ONE form)</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">reggel 8-tól este 6-ig</span><span class="en">from 8am until 6pm</span></div>
+        <div class="ex-row"><span class="hu">hétfőtől péntekig</span><span class="en">from Monday to Friday</span></div>
+      </div>
+    </div>
+
+    <div class="section red">
+      <div class="section-title">senki / semmi — Double Negation</div>
+      <ul>
+        <li>Hungarian requires <strong>double (or multiple) negation</strong></li>
+        <li><span class="hu">senki</span> = nobody, <span class="hu">semmi</span> = nothing — always used with <span class="hu">nem</span> or <span class="hu">nincs</span></li>
+        <li>Suffixes can be added to them just like nouns</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Senki nem jön.</span><span class="en">Nobody is coming.</span></div>
+        <div class="ex-row"><span class="hu">Semmit nem csinálok.</span><span class="en">I'm not doing anything.</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 23 ======== -->
+<div class="unit" id="u23">
+  <div class="unit-header">
+    <span class="unit-num">Unit 23</span>
+    <span class="unit-title">The Infinitive</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Forming the Infinitive</div>
+      <table>
+        <tr><th>Verb type</th><th>Infinitive ending</th><th>Example</th></tr>
+        <tr><td>Regular</td><td class="pill pill-accent">-ni</td><td class="hu">beszél → beszélni</td></tr>
+        <tr><td>Ends in 2 consonants or -ít (back)</td><td class="pill pill-orange">-ani</td><td class="hu">fordít → fordítani</td></tr>
+        <tr><td>Ends in 2 consonants or -ít (front)</td><td class="pill pill-teal">-eni</td><td class="hu">épít → építeni</td></tr>
+        <tr><td>-ik verbs</td><td class="pill pill-accent">-ni (drop -ik first)</td><td class="hu">internetezik → internetezni</td></tr>
+      </table>
+    </div>
+
+    <div class="section red">
+      <div class="section-title">Irregular Infinitives — MUST MEMORIZE</div>
+      <div class="grid2">
+        <ul>
+          <li><span class="hu">eszik → enni</span> (eat)</li>
+          <li><span class="hu">iszik → inni</span> (drink)</li>
+          <li><span class="hu">vesz → venni</span> (buy)</li>
+          <li><span class="hu">visz → vinni</span> (carry)</li>
+          <li><span class="hu">tesz → tenni</span> (put)</li>
+          <li><span class="hu">hisz → hinni</span> (believe)</li>
+        </ul>
+        <ul>
+          <li><span class="hu">van → lenni</span> (be)</li>
+          <li><span class="hu">megy → menni</span> (go)</li>
+          <li><span class="hu">alszik → aludni</span> (sleep)</li>
+          <li><span class="hu">fekszik → feküdni</span> (lie)</li>
+          <li><span class="hu">haragszik → haragudni</span> (be angry)</li>
+          <li><span class="hu">dohányzik → dohányozni</span> (smoke)</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 24 ======== -->
+<div class="unit" id="u24">
+  <div class="unit-header">
+    <span class="unit-num">Unit 24</span>
+    <span class="unit-title">szeret / akar / tud + Infinitive</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Modal-like verbs + infinitive</div>
+      <table>
+        <tr><th>Verb</th><th>Meaning</th><th>Word order</th></tr>
+        <tr><td class="hu">szeret</td><td>like, love</td><td>szeret + infinitive (precedes)</td></tr>
+        <tr><td class="hu">tud</td><td>can, know how</td><td>tud + infinitive (precedes)</td></tr>
+        <tr><td class="hu">akar</td><td>want</td><td>infinitive + akar (infinitive comes first!)</td></tr>
+        <tr><td class="hu">lehet</td><td>it's possible to</td><td>lehet + infinitive (not conjugated)</td></tr>
+      </table>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Szeretek aludni.</span><span class="en">I like sleeping.</span></div>
+        <div class="ex-row"><span class="hu">A gyerekek tudnak biciklizni.</span><span class="en">The children can ride a bike.</span></div>
+        <div class="ex-row"><span class="hu">Táncolni akarok.</span><span class="en">I want to dance.</span></div>
+        <div class="ex-row"><span class="hu">Itt nem lehet teniszezni.</span><span class="en">You can't play tennis here.</span></div>
+      </div>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">Special: -ék ending on names</div>
+      <ul>
+        <li>Annáék = Anna and her family/friends/group</li>
+        <li>Péterék = Péter and his group</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 25 ======== -->
+<div class="unit" id="u25">
+  <div class="unit-header">
+    <span class="unit-num">Unit 25</span>
+    <span class="unit-title">Expressing Wishes + Requests + Dative -nak/-nek</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Expressing a Wish: szeretnék</div>
+      <ul>
+        <li><span class="hu">szeretnék</span> = I would like to (conditional form, very polite)</li>
+        <li>Used with infinitive</li>
+      </ul>
+      <table>
+        <tr><th>Person</th><th>Form</th></tr>
+        <tr><td>én</td><td class="hu">szeretnék</td></tr>
+        <tr><td>te</td><td class="hu">szeretnél</td></tr>
+        <tr><td>ő</td><td class="hu">szeretne</td></tr>
+        <tr><td>mi</td><td class="hu">szeretnénk</td></tr>
+        <tr><td>ti</td><td class="hu">szeretnétek</td></tr>
+        <tr><td>ők</td><td class="hu">szeretnének</td></tr>
+      </table>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Elnézést, szeretnék leszállni!</span><span class="en">Excuse me, I would like to get off.</span></div>
+      </div>
+    </div>
+
+    <div class="section teal">
+      <div class="section-title">Making Polite Requests</div>
+      <ul>
+        <li><span class="hu">Légy szíves + infinitive</span> = Please… (informal)</li>
+        <li><span class="hu">Legyen szíves + infinitive</span> = Please… (formal)</li>
+        <li><span class="hu">Tudsz…?</span> = Could you…? (informal) + infinitive</li>
+        <li><span class="hu">Tud…?</span> = Could you…? (formal) + infinitive</li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Légy szíves segíteni!</span><span class="en">Please help me. (informal)</span></div>
+        <div class="ex-row"><span class="hu">Legyen szíves adni egy tollat.</span><span class="en">Please give me a pen. (formal)</span></div>
+      </div>
+    </div>
+
+    <div class="section orange">
+      <div class="section-title">Dative Case: -nak/-nek (to/for)</div>
+      <ul>
+        <li>Follows vowel harmony: back/mixed → <span class="pill pill-orange">-nak</span>, front → <span class="pill pill-teal">-nek</span></li>
+        <li>Used to show the recipient with verbs: <span class="hu">ad</span> (give), <span class="hu">mond</span> (say), <span class="hu">segít</span> (help), <span class="hu">telefonál</span> (call)</li>
+      </ul>
+      <table style="margin-top:8px">
+        <tr><th>Pronoun</th><th>Dative form</th><th>Meaning</th></tr>
+        <tr><td class="hu">én</td><td class="hu">nekem</td><td>to/for me</td></tr>
+        <tr><td class="hu">te</td><td class="hu">neked</td><td>to/for you</td></tr>
+        <tr><td class="hu">ő</td><td class="hu">neki</td><td>to/for him/her</td></tr>
+        <tr><td class="hu">mi</td><td class="hu">nekünk</td><td>to/for us</td></tr>
+        <tr><td class="hu">ti</td><td class="hu">nektek</td><td>to/for you (pl)</td></tr>
+        <tr><td class="hu">ők</td><td class="hu">nekik</td><td>to/for them</td></tr>
+      </table>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Kati ad Marinak egy almát.</span><span class="en">Kati gives Mari an apple.</span></div>
+        <div class="ex-row"><span class="hu">Segítek Katinak.</span><span class="en">I am helping Kati.</span></div>
+        <div class="ex-row"><span class="hu">Telefonálok Istvánnak.</span><span class="en">I'm calling István.</span></div>
+      </div>
+      <ul style="margin-top:8px">
+        <li>Person owns something → add -nak/-nek to their name: <span class="hu">Ferinek van autója.</span> (Feri has a car.)</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ======== UNIT 26 ======== -->
+<div class="unit" id="u26">
+  <div class="unit-header">
+    <span class="unit-num">Unit 26</span>
+    <span class="unit-title">Possessive</span>
+  </div>
+  <div class="unit-body">
+
+    <div class="section">
+      <div class="section-title">Possessive Suffixes (singular possession)</div>
+      <table>
+        <tr><th>Person</th><th>Back (kutyá-)</th><th>Front (kert-)</th><th>Meaning</th></tr>
+        <tr><td>én</td><td class="hu">kutyám</td><td class="hu">kertem</td><td>my dog / my garden</td></tr>
+        <tr><td>te</td><td class="hu">kutyád</td><td class="hu">kerted</td><td>your dog</td></tr>
+        <tr><td>ő</td><td class="hu">kutyája</td><td class="hu">kertje</td><td>his/her dog</td></tr>
+        <tr><td>mi</td><td class="hu">kutyánk</td><td class="hu">kertünk</td><td>our dog</td></tr>
+        <tr><td>ti</td><td class="hu">kutyátok</td><td class="hu">kertetek</td><td>your dog (pl)</td></tr>
+        <tr><td>ők</td><td class="hu">kutyájuk</td><td class="hu">kertjük</td><td>their dog</td></tr>
+      </table>
+      <ul style="margin-top:10px">
+        <li>For consonant-ending words: linking vowel = same as in plural form</li>
+        <li>Word ends in vowel → always add <strong>-j-</strong> version: kocsi → kocsija, alma → almája</li>
+        <li>Word ends in s, sz, z, c, cs, j, r, gy, ny → <strong>NO -j-</strong>: ház → háza, tanár → tanára</li>
+      </ul>
+    </div>
+
+    <div class="section green">
+      <div class="section-title">Expressing "to have" — Hungarian style</div>
+      <ul>
+        <li>Hungarian has NO "have" verb → uses <strong>van + possessive suffix</strong> structure</li>
+        <li>Positive: <span class="hu">Van egy macskám.</span> (I have a cat.)</li>
+        <li>Negative: <span class="hu">Nincs időm.</span> (I don't have time.) — van/nincs is NOT conjugated here!</li>
+        <li>The person shows via the <strong>possessive suffix on the noun</strong></li>
+      </ul>
+      <div class="example-block">
+        <div class="ex-row"><span class="hu">Van egy autóm.</span><span class="en">I have a car.</span></div>
+        <div class="ex-row"><span class="hu">Van egy autód.</span><span class="en">You have a car.</span></div>
+        <div class="ex-row"><span class="hu">Van egy autója.</span><span class="en">He/she has a car.</span></div>
+        <div class="ex-row"><span class="hu">Van házunk.</span><span class="en">We have a house.</span></div>
+        <div class="ex-row"><span class="hu">Ferinek van autója.</span><span class="en">Feri has a car. (name → add -nak/-nek)</span></div>
+      </div>
+      <div class="callout">Dative pronoun (nekem, neked…) only appears when emphasizing the owner: Nekem nincs autóm, de neked van.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div style="text-align:center; padding: 32px 16px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--border); margin-top: 24px;">
+  Based on <em>Lépésenként magyarul 1</em> (2017) by Durst Péter · Grammar Notes Units 2–26 · Good luck on your exam! 🇭🇺
+</div>
+
+</body>
+</html>
